@@ -1,0 +1,2 @@
+# Satta-king
+SATTA. KA KING.   RESULT ALL TIME FAST
